@@ -54,7 +54,7 @@ Part no.;Part name;Description / function;Qty;Unit;Added functionality;Part type
 01-018;;;;;;;;;;;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
 01-019;;;;;;;;;;;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
 01-020;;;;;;;;;;;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
-02;Climate chamber;41 part lines;;;;;;;;;;;;;;;;;;€ 151,61;€ 249,82;;;Chamber with active humidity control;;;;
+02;Climate chamber;42 part lines;;;;;;;;;;;;;;;;;;€ 151,61;€ 249,82;;;Chamber with active humidity control;;;;
 02-001;Base Plate;Bottom plate of chamber;1;pcs;Base plunger;3D printed – FDM;Made;PETG;;STL, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
 02-002;Right Wall;Right wall of chamber (Sample inlet side);1;pcs;Base plunger;Laser cut;Made;PPMA;;DXF, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
 02-003;Left Wall;Left Wall of chamber (LED side);1;pcs;Base plunger;Laser cut;Made;PPMA;;DXF, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
@@ -63,7 +63,7 @@ Part no.;Part name;Description / function;Qty;Unit;Added functionality;Part type
 02-006;Door lid;Sealing Lid between door and walls;1;pcs;Base plunger;3D printed – FDM;Made;PETG;;STL, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
 02-007;Door;Door of chamber;1;pcs;Base plunger;3D printed – FDM;Made;PETG;;STL, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
 02-008;Door hinge half;Half of the Hinge mounted on Door and Left Wall;4;pcs;Base plunger;3D printed – FDM;Made;PETG;;STL, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
-02-009;Humidity Tube Inlet;Connection Piece for connecting Humidifier tube to Chamber;2;pcs;Base plunger;3D printed – FDM;Made;PLA;;STL, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
+02-009;Humidity Tube Inlet;Connection Piece for connecting Humidifier tube to Chamber;1;pcs;Base plunger;3D printed – FDM;Made;PLA;;STL, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
 02-010;Sample Inlet Housing Inside;Inside housing for sample inlet Slider;1;pcs;Base plunger;3D printed – FDM;Made;PLA;;STL, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
 02-011;Sample Inlet Housing Outside;Outside housing for sample inlet Slider;1;pcs;Base plunger;3D printed – FDM;Made;PLA;;STL, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
 02-012;Sample Inlet Slider;Manual slider for Sample inlet;1;pcs;Base plunger;3D printed – FDM;Made;PLA;;STL, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
@@ -96,7 +96,7 @@ Part no.;Part name;Description / function;Qty;Unit;Added functionality;Part type
 02-039;60 ml syringe;For refilling the reservoir;1;pcs;Base plunger;Purchased – off the shelf;Bought;;;;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
 02-040;Valve support box;3d printed box for placing the valve in.;1;pcs;Base plunger;3D printed – FDM;Made;PETG;;STL, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
 02-041;Valve support box lid;Closing lid of the box containing the 3 way valve;1;pcs;Base plunger;3D printed – FDM;Made;PETG;;STL, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
-02-042;;;;;;;;;;;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
+02-042;Extended humidifier tube inlet;Extended to house the fan. Connection Piece for connecting Humidifier tube to Chamber;1;pcs;Base plunger;3D printed – FDM;Made;PLA;;STL, STEP, Fusion;;;;;;;;;;;;;;;;ONWAAR;ONWAAR;ONWAAR
 03;LED;14 part lines;;;;;;;;;;;;;;;;;;€ 6.104,37;€ 6.114,46;;;LED illumination of the sample just before vitrification;;;;
 03-001;LED driver;Thorlabs T-Cube LED driver;4;pcs;LED illumination;Purchased – off the shelf;Bought;;;STEP;Thorlabs;LEDD1B;Thorlabs;;https://www.thorlabs.com/item/ledd1b;;1;€ 345,46;€ 345,46;€ 1.381,84;€ 1.381,84;Catalogue price;2026-10-22;Four drivers, one per UV LED. The optional green LED (03-007) needs no extra driver: disconnect one driver from a UV LED and connect it to the green LED. Each driver needs its own 15 V power supply (03-002).;;ONWAAR;WAAR;ONWAAR
 03-002;15 V DC power supply;15 V, 2.66 A power supply unit for one K-/T-Cube (the LEDD1B is sold without power supply);4;pcs;LED illumination;Purchased – off the shelf;Bought;;;;Thorlabs;KPS201;Thorlabs;;https://www.thorlabs.com/item/KPS201;;1;€ 39,22;€ 39,22;€ 156,88;€ 156,88;Catalogue price;2026-10-23;Our setup uses the older Thorlabs KPS101 (15 V, 2.4 A), which was discontinued in January 2022 and replaced by the KPS201.;;ONWAAR;ONWAAR;ONWAAR
