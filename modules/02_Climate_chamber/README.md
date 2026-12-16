@@ -48,14 +48,14 @@ Below is a picture of the assembly. Right after, the exploded view with the corr
 
 <img src = "images/02.1_Humidifier_Chamber/Humidifier chamber Isometric.png" width = "1000">
 
-<img width="617" height="802" alt="image" src="https://github.com/user-attachments/assets/2b44678d-09fa-467e-9b6c-590efec82362" />
+<img width="610" height="796" alt="image" src="https://github.com/user-attachments/assets/0bb586c9-3f53-4f08-9d6f-b821fba4d849" />
 
 The humidifier tube that transports the mist towards the climate chamber is connected to the sides of the humidifier chamber at the tube inlets. At the front of the humidifier, two pneumatic fittings are placed. The left fitting is directly connected through pneumatic tubing to the left fitting of the reservoir. The right fitting is connected to the bottom side of the lever assembly.
 
 ### Assembly instructions: 02.1 Humidifier chamber assembly
 For the humidifier chamber, an assembly animation is also created that, as a starting point, has an exploded view.
 
-https://github.com/user-attachments/assets/509ea023-911e-4862-a4f4-a3f68c2f4d24
+https://github.com/user-attachments/assets/51c633db-17e7-4f8d-bf56-ae2c08848d77
 
 Additional assembly notes:
 - Before mounting the pneumatic fitting, first tap the humidifier holes to recreate the thread. Then the pneumatic fittings can be screwed on.
