@@ -13,4 +13,20 @@ In the current setup, there are 4 UV light sources used, controlled by 4 identic
 So, depending on the type of research that will be conducted, the LED module can be removed or modified. Within this repository, the entire LED module is documented as used in the setup. In the Optobot setup, 4 LED drivers were used to control the 4 UV LED sources. In the case when it was switched to only the single green LED source, one of the LED drivers was disconnected from the UV LED and connected to the green LED. The number of LED drivers therefore depends on the number of LED sources that need to be controlled individually.
 
 ## Lens mount assembly
-Within the LED module, there is only 1 assembly that exists besides the individual LED parts, and that is the Lens mount assembly.
+Within the LED module, there is only 1 assembly that exists besides the individual LED parts, and that is the Lens mount assembly. A picture of the assembly is shown below with right below that an exploded view of the assembly with balloons and a parts list indicating the Parts used within the lens mount assembly.
+
+<img width="2100" height="1500" alt="Lens mount Isometric" src="https://github.com/user-attachments/assets/563e24ad-6b67-4924-a9ef-db8e67c943b3" />
+
+<img width="490" height="742" alt="image" src="https://github.com/user-attachments/assets/12e7b743-eede-436b-b74c-f0c54bec5b08" />
+
+**Lens mount assembly steps**
+Again, a video was created that shows how the Lens mount should be assembled. The video is shown below.
+
+https://github.com/user-attachments/assets/b709530d-6353-4bdb-9c87-c011e684c90f
+
+Additional assembly notes:
+- The aspheric condenser and the convex lens are already mounted at the start into the long lens tube and the adjustable lens tube, respectively.
+- The locating pin is not screwed into the climate chamber, it is just form-fitted into the hole there.
+- The light can be focused by turning the adjustable lens tube. In doing so, the distance between the condenser and the convex lens can be altered. This way, the focus of the light beams can be adjusted. 
+
+
